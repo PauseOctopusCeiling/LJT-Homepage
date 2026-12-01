@@ -24,7 +24,7 @@ I am **Junteng Liu**, a first-year PhD candidate at the **HKUST NLP Group**, Hon
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024 – Present
-  - HKUST NLP Group; supervisor: Professor Junxian He
+  - HKUST NLP Group (led by Professor Junxian He); supervisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University, 2020 – 2024
   - Graduated in June 2024
   - Received the Zhiyuan Honor Scholarship
@@ -49,7 +49,7 @@ I am **Junteng Liu**, a first-year PhD candidate at the **HKUST NLP Group**, Hon
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (NeurIPS 2023). Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023). Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
 
-See the [Publications](/publications/) page for more details.
+See the [Publications]({{ '/publications/' | relative_url }}) page for more details.
 
 ## Skills
 
