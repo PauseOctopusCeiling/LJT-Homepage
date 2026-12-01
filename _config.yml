@@ -5,8 +5,8 @@ title                    : "Junteng Liu"
 title_separator          : "-"
 name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu's academic portfolio"
-url                      : "https://PauseOctopusCeiling.github.io/LJT-Homepage"
-baseurl                  : ""
+url                      : "https://PauseOctopusCeiling.github.io"
+baseurl                  : "/LJT-Homepage"
 repository               : "PauseOctopusCeiling/LJT-Homepage"
 
 # Site Author
